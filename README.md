@@ -90,7 +90,7 @@ Each release has builds for Linux, macOS (universal) and Windows and a
 
 Requirements:
 
-- Go 1.25+
+- Go 1.26+
 - Node.js 24 and pnpm
 - [Wails v2](https://wails.io) CLI: `go install github.com/wailsapp/wails/v2/cmd/wails@latest`
 - [just](https://just.systems) and [golangci-lint](https://golangci-lint.run) v2

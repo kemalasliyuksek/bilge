@@ -93,7 +93,7 @@ Her sürümde Linux, macOS (universal) ve Windows derlemeleri ile bir
 
 Gerekenler:
 
-- Go 1.25+
+- Go 1.26+
 - Node.js 24 ve pnpm
 - [Wails v2](https://wails.io) CLI: `go install github.com/wailsapp/wails/v2/cmd/wails@latest`
 - [just](https://just.systems) ve [golangci-lint](https://golangci-lint.run) v2

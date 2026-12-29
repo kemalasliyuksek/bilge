@@ -6,6 +6,17 @@ All notable changes to bilge are listed here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Building from source now needs Go 1.26 or newer.
+
+### Security
+
+- Updated Wails to 2.17.1. On Linux, frames embedded in the window can no
+  longer reach the bridge to the Go backend
+  ([GHSA-r5j2-ghh9-2jqw](https://github.com/wailsapp/wails/security/advisories/GHSA-r5j2-ghh9-2jqw)).
+  bilge embeds no frames, so this is a precaution.
+
 ## [0.2.0] - 2026-11-21
 
 ### Added
